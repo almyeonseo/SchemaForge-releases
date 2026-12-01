@@ -96,6 +96,13 @@ macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 
 | 검색 칸의 검색어 지우기 — 비어 있으면 창 닫기 | `Esc` | `Esc` |
 | 다음 / 이전 분류 탭 | `Ctrl+Tab` / `Ctrl+Shift+Tab` | `Control+Tab` / `Control+Shift+Tab` |
 
+### 연결 순서 편집 창
+
+| 동작 | Windows·Linux | macOS |
+|---|---|---|
+| 고른 연결을 한 칸 위로 / 아래로 | `Alt+↑` / `Alt+↓` | `Option+↑` / `Option+↓` |
+| 끄는 중이면 그 끌기만 거두기 — 아니면 저장하지 않고 창 닫기 | `Esc` | `Esc` |
+
 ### DB 탐색기
 
 | 동작 | Windows·Linux | macOS |
