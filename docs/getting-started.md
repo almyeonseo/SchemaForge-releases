@@ -19,7 +19,7 @@
 
 | OS | 받을 파일 | 설치 |
 |---|---|---|
-| Windows (x64) | `SchemaForge-<버전>-win-x64-setup.exe` | 실행하면 관리자 권한 없이 설치되고 시작 메뉴에 등록된다. 제거는 설정 > 앱 |
+| Windows (x64) | `SchemaForge-<버전>-win-x64-setup.exe` | 실행하면 관리자 권한 없이 설치되고 시작 메뉴에 등록된다. 제거는 설정 > 앱. 앱이 켜져 있으면 설치·제거가 파일을 지우기 전에 멈추고 앱을 닫으라고 알린다 |
 | macOS (Apple Silicon) | `SchemaForge-<버전>-osx-arm64.dmg` | dmg를 열어 앱을 Applications로 끌어 넣는다 |
 | macOS (Intel) | `SchemaForge-<버전>-osx-x64.dmg` | 위와 같다 |
 | Linux (x64) | `SchemaForge-<버전>-x86_64.AppImage` | 실행 권한을 주고(`chmod +x`) 실행한다 |

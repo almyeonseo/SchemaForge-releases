@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.12 작성률 보기](comments-review.md) · 다음: [2.14 저장 이력](comments-history.md)
 
-이 장은 SchemaForge 1.13.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.14.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -27,7 +27,7 @@
 ### 여는 법
 
 1. DB 탐색기에서 **맞출 DB(대상)** 노드를 오른쪽 클릭 > `다른 DB 코멘트와 비교...`. 오른쪽 클릭한 DB가 저장할 곳이다.
-2. 창에서 기준 연결과 기준 DB를 고른다. 처음에는 대상과 같은 연결이 골라져 있고, 다른 연결을 고르면 대상과 이름이 같은 DB를 먼저 고른다.
+2. 창에서 기준 연결과 기준 DB를 고른다. 처음에는 대상과 같은 연결이 골라져 있고, 다른 연결을 고르면 대상과 이름이 같은 DB를 먼저 고른다. 같은 이름이 없어도 시스템 DB(`master`, `information_schema` 등)는 미리 고르지 않는다.
    대상과 같은 연결의 같은 DB는 고를 수 없다. 기준 연결 목록에는 대상과 같은 종류의 연결(SQL Server끼리, MariaDB끼리)만 나온다.
 3. `비교`를 누르면 `코멘트 비교: {DB}` 탭이 열린다. 같은 대상·같은 기준으로 다시 열면 열린 탭으로 간다.
 

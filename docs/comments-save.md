@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.4 채울 곳만 보기](comments-filter.md) · 다음: [2.6 저장 충돌](comments-conflict.md)
 
-이 장은 SchemaForge 1.13.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.14.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -54,5 +54,6 @@
 ### 저장하지 않은 편집을 지키는 장치
 
 - 변경이 남은 탭이나 앱을 닫으면 `저장 / 저장 안 함 / 취소`를 묻는다. 여러 탭을 한꺼번에 닫아도 한 번만 묻는다.
+- 코멘트를 DB에 쓰는 중에는 앱을 닫지 않는다. 상태줄과 출력 창에 `코멘트를 저장하는 중이라 닫지 않았습니다. 저장이 끝난 뒤 다시 닫으세요.`가 보인다.
 - 탭을 밖으로 끌어 창으로 분리한 문서도 같다. 분리한 창의 `×`를 누르면 창을 닫기 전에 묻고, `취소`하면 창과 문서가 그대로 남는다.
 - 변경이 남은 문서에서 **새로고침**을 누르면, 편집을 버리고 다시 읽을지 먼저 묻는다.
