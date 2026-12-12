@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.3 값 입력하기](comments-input.md) · 다음: [2.5 저장하기](comments-save.md)
 
-이 장은 SchemaForge 1.14.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.15.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -19,6 +19,7 @@
 - [2.13 다른 DB와 비교해 맞추기](comments-compare.md#213-다른-db와-비교해-맞추기)
 - [2.14 저장 이력](comments-history.md#214-저장-이력)
 - [2.15 변경분을 SQL 스크립트로 내보내기](comments-script.md#215-변경분을-sql-스크립트로-내보내기)
+- [2.16 테이블 관계 보기(ERD)](comments-erd.md#216-테이블-관계-보기erd)
 
 ## 2.4 채울 곳만 보기
 
@@ -30,7 +31,7 @@
 | `변경만` | 체크를 켜고 끈다 | `변경`이 체크된 행(저장하지 않은 변경이 있는 행) |
 | 검색 | 검색 칸에 쓰고 `Enter` 또는 돋보기. `✕`로 지운다 | 검색어가 든 행 |
 
-따로 `F8`을 누르면 거르지 않고 이름이 빈 다음 칸으로 간다(이전은 `Shift+F8`). 탭이 여럿이면 지금 탭 안에서만 움직인다.
+따로 `F8`(macOS `Cmd+'`)을 누르면 거르지 않고 이름이 빈 다음 칸으로 간다(이전은 `Shift+F8`, macOS `Shift+Cmd+'`). 탭이 여럿이면 지금 탭 안에서만 움직인다.
 
 - **함께 켜면 모두 만족하는 행만 남는다(AND).** 예: 검색어 `주문` + `미작성만` + `변경만`이면 "`주문`이 들어 있고, 이름이 비었고, 고친 행"만 남는다.
 - 검색어는 분류 목록 문서에서는 개체를, 개체 문서에서는 컬럼·파라미터 같은 하위 항목을 거른다. `미작성만`과 `변경만`은 개체와 하위 항목 모두에 걸린다.

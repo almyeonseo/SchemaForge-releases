@@ -29,6 +29,7 @@ SchemaForge로 MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 개체에 이�
 |  | [2.13 다른 DB와 비교해 맞추기](comments-compare.md) | 다른 DB나 내보낸 파일을 기준으로 다르거나 빈 항목 맞추기 |
 |  | [2.14 저장 이력](comments-history.md) | 저장 이력과 이전 값으로 되돌리기 |
 |  | [2.15 변경분을 SQL 스크립트로 내보내기](comments-script.md) | 고친 값을 DB에 쓰지 않고 SQL 스크립트로 내보내기 |
+|  | [2.16 테이블 관계 보기(ERD)](comments-erd.md) | 외래키로 이어진 테이블을 이름으로 보기 |
 | 3. 파일로 주고받기 | [3.1 내보내기](import-export.md) | 두 파일 기능의 차이, CSV·Excel 내보내기(보이는 행만 포함) |
 |  | [3.2 가져오기](import.md) | 엑셀에서 고친 파일을 그리드에 채우고 확인한 뒤 저장하기 |
 |  | [3.3 정의서 내보내기](definition-export.md) | 개체를 골라 표제부를 갖춘 제출용 엑셀 정의서 만들기 |
@@ -68,4 +69,4 @@ SchemaForge로 MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 개체에 이�
 > 저장하면 바로 그 DB의 `MS_Description` 확장 속성(MariaDB·MySQL은 개체의 `COMMENT`, PostgreSQL·Oracle은 `COMMENT ON`)이 바뀐다. 처음에는 개발·테스트용 DB로
 > 연습하는 것이 좋다.
 
-이 설명서는 1.14.0 기준이다. 화면이 설명과 다르면 [Issues](https://github.com/almyeonseo/SchemaForge-releases/issues)에 알려 주면 고친다.
+이 설명서는 1.15.0 기준이다. 화면이 설명과 다르면 [Issues](https://github.com/almyeonseo/SchemaForge-releases/issues)에 알려 주면 고친다.

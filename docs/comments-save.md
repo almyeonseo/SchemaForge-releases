@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.4 채울 곳만 보기](comments-filter.md) · 다음: [2.6 저장 충돌](comments-conflict.md)
 
-이 장은 SchemaForge 1.14.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.15.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -19,6 +19,7 @@
 - [2.13 다른 DB와 비교해 맞추기](comments-compare.md#213-다른-db와-비교해-맞추기)
 - [2.14 저장 이력](comments-history.md#214-저장-이력)
 - [2.15 변경분을 SQL 스크립트로 내보내기](comments-script.md#215-변경분을-sql-스크립트로-내보내기)
+- [2.16 테이블 관계 보기(ERD)](comments-erd.md#216-테이블-관계-보기erd)
 
 ## 2.5 저장하기
 
@@ -49,6 +50,7 @@
 - 바뀐 칸만 적는다. 이름과 설명이 둘 다 바뀌면 한 줄에 `, `로 잇는다. 빈 값은 `''`로 적는다.
 - 이전 값은 DB에 있던 값, 새 값은 DB에 보낸 값(앞뒤 공백을 뺀 값)이다.
 - 저장이 실패하면 롤백되어 DB에서 바뀐 것이 없으므로 항목 줄을 남기지 않는다.
+- 마지막에 서버의 답을 받지 못하면(연결이 끊기는 등) `저장됐는지 알 수 없습니다. 새로고침해 확인하세요`가 보인다. 변경 표시는 남고 저장 이력에는 남지 않는다. 새로고침해 DB 값을 확인한 뒤 다시 저장한다.
 - 출력 창은 앱을 끄면 비워진다. 앱을 다시 켠 뒤에 이전 값을 찾으려면 [2.14절](comments-history.md#214-저장-이력)의 저장 이력을 본다.
 
 ### 저장하지 않은 편집을 지키는 장치

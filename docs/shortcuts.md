@@ -8,9 +8,11 @@
 ## 5.2 단축키
 
 앱 안에서는 **도움말 > 단축키 목록**으로 지금 OS에 맞는 표를 볼 수 있다.
-macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 표의 macOS 칸에 적었다.
+macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 표의 macOS 칸에 적었다. Mac 앱에서 흔히 쓰는 키(다시 실행 `Shift+Cmd+Z`, 다음 찾기 `Cmd+G`)를 따른다.
 
 - 종료는 `Cmd+Q`, 바꾸기는 `Cmd+Option+F`다(`Cmd+H`는 macOS에서 앱 숨기기다).
+- `Cmd+M`은 창 최소화, `Control+Cmd+F`는 전체 화면이다(메뉴 막대의 `창`·`보기`).
+- `F1`·`F3`·`F8`은 `fn`과 함께 눌러도 된다.
 - `Alt`는 `Option`이다.
 - `Tab`이 든 키는 macOS에서도 `Control`이다. `Cmd+Tab`은 macOS가 앱 전환에 쓴다.
 - `Ctrl+K, Ctrl+C`처럼 쉼표로 이은 키는 앞 키를 누른 뒤 뒤 키를 누르는 두 번 누르기다.
@@ -25,37 +27,38 @@ macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 
 | 지금 탭 저장 — 코멘트 문서는 DB에, SQL 편집기는 파일에 | `Ctrl+S` | `Cmd+S` |
 | 모두 저장 — 열린 탭의 코멘트 문서와 SQL 편집기 | `Ctrl+Shift+S` | `Cmd+Shift+S` |
 | 현재 탭 닫기 | `Ctrl+W` | `Cmd+W` |
-| 라이트·다크 테마 바꾸기 | `Ctrl+T` | `Cmd+T` |
+| 다음 / 이전 문서 탭 | `Ctrl+PageDown` / `Ctrl+PageUp` | `Shift+Cmd+]` / `Shift+Cmd+[` |
+| 라이트·다크 테마 바꾸기 | `Ctrl+T` | `Control+Cmd+T` |
 | 설정 | `Ctrl+,` | `Cmd+,` |
-| 사용 설명서 열기 | `F1` | `F1` |
+| 사용 설명서 열기 | `F1` | `Shift+Cmd+/` |
 | SQL 편집기 탭에서는 실행, DB 탐색기 안에서는 연결 프로필 새로고침 | `F5` | `F5` |
 | SQL 실행 — DB 탐색기에 포커스가 있어도 실행 | `Ctrl+Enter` | `Cmd+Enter` |
 | 커서가 있는 일괄 처리(`GO` 줄 사이)만 실행 | `Ctrl+Shift+Enter` | `Cmd+Shift+Enter` |
 | 예상 규모 확인 — 실행 계획만 묻고 실행하지 않는다([4.3](sql-editor-estimate.md#43-예상-규모-줄)) | `Ctrl+L` | `Cmd+L` |
 | SQL 실행 중단 — 변경은 되돌려진다 | `Ctrl+.` | `Cmd+.` |
 | SQL 편집기의 결과 창 숨기기·펼치기 | `Ctrl+R` | `Cmd+R` |
-| 이름이 비어 있는 다음 / 이전 항목 (코멘트 문서) | `F8` / `Shift+F8` | `F8` / `Shift+F8` |
+| 이름이 비어 있는 다음 / 이전 항목 (코멘트 문서) | `F8` / `Shift+F8` | `Cmd+'` / `Shift+Cmd+'` |
 | 종료 | `Alt+F4` | `Cmd+Q` |
 
 ### SQL 편집기
 
 | 동작 | Windows·Linux | macOS |
 |---|---|---|
-| 실행 취소 / 다시 실행 | `Ctrl+Z` / `Ctrl+Y` | `Cmd+Z` / `Cmd+Y` |
+| 실행 취소 / 다시 실행 | `Ctrl+Z` / `Ctrl+Y` | `Cmd+Z` / `Shift+Cmd+Z` |
 | 잘라내기 / 복사 / 붙여넣기 | `Ctrl+X` / `Ctrl+C` / `Ctrl+V` | `Cmd+X` / `Cmd+C` / `Cmd+V` |
 | 찾기 — 결과 그리드에 포커스가 있으면 결과에서 찾기 | `Ctrl+F` | `Cmd+F` |
 | 바꾸기 — 찾기 칸을 바꾸기 모드로 연다 | `Ctrl+H` | `Cmd+Option+F` |
-| 다음 / 이전 찾기 | `F3` / `Shift+F3` | `F3` / `Shift+F3` |
+| 다음 / 이전 찾기 | `F3` / `Shift+F3` | `Cmd+G` / `Shift+Cmd+G` |
 | 검색창 닫기 | `Esc` | `Esc` |
-| 줄로 이동 — 줄 번호(줄:열)를 넣어 그 자리로 | `Ctrl+G` | `Cmd+G` |
+| 줄로 이동 — 줄 번호(줄:열)를 넣어 그 자리로 | `Ctrl+G` | `Control+G` |
 | 고른 줄 주석 처리 | `Ctrl+K, Ctrl+C` | `Cmd+K, Cmd+C` |
 | 고른 줄 주석 해제 | `Ctrl+K, Ctrl+U` | `Cmd+K, Cmd+U` |
 | 커서 줄에 책갈피 넣기·빼기 — 줄 번호 왼쪽 칸을 눌러도 같다 | `Ctrl+K, Ctrl+K` | `Cmd+K, Cmd+K` |
 | 다음 / 이전 책갈피 | `Ctrl+K, Ctrl+N` / `Ctrl+K, Ctrl+P` | `Cmd+K, Cmd+N` / `Cmd+K, Cmd+P` |
 | 책갈피 모두 지우기 | `Ctrl+K, Ctrl+L` | `Cmd+K, Cmd+L` |
 | 커서의 개체 이름으로 코멘트 문서 열기 | `F12` | `F12` |
-| 모두 접기 — 가장 바깥 블록만 | `Ctrl+M, Ctrl+O` | `Cmd+M, Cmd+O` |
-| 모두 펴기 | `Ctrl+M, Ctrl+L` | `Cmd+M, Cmd+L` |
+| 모두 접기 — 가장 바깥 블록만 | `Ctrl+M, Ctrl+O` | `Option+Cmd+←` |
+| 모두 펴기 | `Ctrl+M, Ctrl+L` | `Option+Cmd+→` |
 | 대문자로 / 소문자로 — 고른 글자, 없으면 커서가 있는 단어 | `Ctrl+Shift+U` / `Ctrl+Shift+L` | `Cmd+Shift+U` / `Cmd+Shift+L` |
 | 짝 괄호로 이동 | `Ctrl+]` | `Cmd+]` |
 | 줄 복제 — 커서 줄이나 고른 줄들을 바로 아래에 | `Ctrl+D` | `Cmd+D` |
@@ -71,7 +74,7 @@ macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 
 | 고른 셀 복사 / 열 이름까지 복사 | `Ctrl+C` / `Ctrl+Shift+C` | `Cmd+C` / `Cmd+Shift+C` |
 | 전체 선택 | `Ctrl+A` | `Cmd+A` |
 | 셀 더하기·빼기 | `Ctrl`+클릭 | `Cmd`+클릭 |
-| 결과에서 찾기의 다음 / 이전 | `Enter`·`F3` / `Shift+Enter`·`Shift+F3` | 같다 |
+| 결과에서 찾기의 다음 / 이전 | `Enter`·`F3` / `Shift+Enter`·`Shift+F3` | 같고 `Cmd+G` / `Shift+Cmd+G`도 된다 |
 
 ### 코멘트 그리드·입력칸에서
 

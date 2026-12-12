@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.8 Excel에서 붙여넣기](comments-fill.md) · 다음: [2.10 같은 컬럼명 이름 맞추기](comments-match.md)
 
-이 장은 SchemaForge 1.14.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.15.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -19,6 +19,7 @@
 - [2.13 다른 DB와 비교해 맞추기](comments-compare.md#213-다른-db와-비교해-맞추기)
 - [2.14 저장 이력](comments-history.md#214-저장-이력)
 - [2.15 변경분을 SQL 스크립트로 내보내기](comments-script.md#215-변경분을-sql-스크립트로-내보내기)
+- [2.16 테이블 관계 보기(ERD)](comments-erd.md#216-테이블-관계-보기erd)
 
 ## 2.9 이름 제안으로 채우기
 
@@ -40,5 +41,6 @@
 - **테이블 컬럼은 외래키가 가리키는 컬럼의 이름을 먼저 제안한다.** 외래키가 없거나 가리키는 컬럼에 이름이 없으면 같은 컬럼명 제안을 쓴다.
 - **테이블 타입의 컬럼도** 같은 컬럼명의 이름을 제안한다.
 - **인덱스·제약조건 탭은 키 컬럼의 이름으로 지은 이름을 제안한다**(`주문일자 인덱스`, `고객 참조` 등). FK는 참조 테이블, DEFAULT는 대상 컬럼의 이름을 쓴다.
+- **`ID`·`NO`·`CODE`·`NAME` 컬럼에는 같은 컬럼명 제안을 하지 않는다.** 테이블마다 가리키는 것이 달라서다. 외래키·뷰 원본을 따라간 제안은 한다.
 - 설명은 제안하지 않는다.
 - 제안은 문서를 열 때 한 번 읽는다. 다른 문서에서 저장한 이름은 `새로고침`해야 제안에 반영된다.

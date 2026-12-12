@@ -1,6 +1,6 @@
 # 3. 파일로 주고받기
 
-[목차](README.md) · 이전: [2.15 변경분을 SQL 스크립트로 내보내기](comments-script.md) · 다음: [3.2 가져오기](import.md)
+[목차](README.md) · 이전: [2.16 테이블 관계 보기(ERD)](comments-erd.md) · 다음: [3.2 가져오기](import.md)
 
 파일로 내보내는 기능은 두 가지다. 용도가 다르다.
 
