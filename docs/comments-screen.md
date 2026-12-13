@@ -77,7 +77,7 @@ DB 탐색기 트리는 `연결 > DB > 분류 폴더(테이블·뷰 등) > 개체
 
 ### 제약조건 탭
 
-SQL Server 테이블 문서에는 `제약조건` 탭이 있다. CHECK·DEFAULT·FK 제약조건에 이름·설명을 단다.
+SQL Server와 PostgreSQL 테이블 문서에는 `제약조건` 탭이 있다. CHECK·DEFAULT·FK 제약조건에 이름·설명을 단다(PostgreSQL은 CHECK·FK만).
 
 | 칸 | 뜻 |
 |---|---|
@@ -87,7 +87,7 @@ SQL Server 테이블 문서에는 `제약조건` 탭이 있다. CHECK·DEFAULT·
 
 - PK·UNIQUE는 인덱스 탭에서 다룬다. 같은 대상을 두 곳에서 고치지 않게 하려는 것이다.
 - 저장·가져오기·내보내기·변경분 스크립트는 다른 탭과 같다.
-- 뷰 문서와 MariaDB 연결에는 이 탭이 없다.
+- 뷰 문서와 MariaDB·MySQL·Oracle 연결에는 이 탭이 없다.
 
 ### 툴바
 

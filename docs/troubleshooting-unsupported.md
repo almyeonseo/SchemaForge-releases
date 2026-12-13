@@ -16,7 +16,7 @@
 
 - MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 이외의 DBMS
 - MariaDB·MySQL 인덱스·STORED 계산 컬럼 코멘트 저장(읽기만 한다), MariaDB·MySQL 제약조건·뷰·트리거 코멘트
-- Oracle 인덱스·프로시저·함수 코멘트(코멘트 자리가 없어 읽기만 한다), Oracle 패키지 안의 프로시저·함수, Oracle 테이블의 `CREATE` 문 열기
+- Oracle 인덱스·프로시저·함수 코멘트(코멘트 자리가 없어 읽기만 한다), Oracle 패키지 안의 프로시저·함수
 - PostgreSQL 파라미터 코멘트(읽기만 한다), PostgreSQL 테이블의 `CREATE` 문 열기
 - 서로 다른 종류의 DB 사이 코멘트 비교(같은 종류끼리만 비교한다)
 - 테이블·컬럼 자체를 만들거나 바꾸는 일 (코멘트만 다룬다)

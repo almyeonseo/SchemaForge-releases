@@ -33,7 +33,7 @@ macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 
 | 사용 설명서 열기 | `F1` | `Shift+Cmd+/` |
 | SQL 편집기 탭에서는 실행, DB 탐색기 안에서는 연결 프로필 새로고침 | `F5` | `F5` |
 | SQL 실행 — DB 탐색기에 포커스가 있어도 실행 | `Ctrl+Enter` | `Cmd+Enter` |
-| 커서가 있는 일괄 처리(`GO` 줄 사이)만 실행 | `Ctrl+Shift+Enter` | `Cmd+Shift+Enter` |
+| 커서가 있는 일괄 처리(`GO` 줄 사이)만 실행 — SQL Server 연결에서만 | `Ctrl+Shift+Enter` | `Cmd+Shift+Enter` |
 | 예상 규모 확인 — 실행 계획만 묻고 실행하지 않는다([4.3](sql-editor-estimate.md#43-예상-규모-줄)) | `Ctrl+L` | `Cmd+L` |
 | SQL 실행 중단 — 변경은 되돌려진다 | `Ctrl+.` | `Cmd+.` |
 | SQL 편집기의 결과 창 숨기기·펼치기 | `Ctrl+R` | `Cmd+R` |
@@ -85,7 +85,7 @@ macOS에서는 대개 `Ctrl` 자리를 `Cmd`로 누른다. 다른 점은 아래 
 | 보이는 행에서 찾아 바꾸기 — 셀을 편집하는 중에는 입력칸이 먼저 받는다 | `Ctrl+H` | `Cmd+Option+F` |
 | 고른 행 하나의 설명을 큰 창에서 편집 | `Shift+F2` | `Shift+F2` |
 | 편집 중 값을 넣고 옆 칸으로 (편집 상태 유지) | `Tab` | `Tab` |
-| 편집을 끝내고 아래 행으로 — 다음 행은 `F2`로 다시 편집한다 | `Enter` | `Enter` |
+| 편집 중 값을 넣고 아래 행의 같은 칸으로 (편집 상태 유지) — 마지막 행에서는 편집이 끝난다 | `Enter` | `Enter` |
 | 셀 편집 취소 — 편집 전 값으로 돌아간다 | `Esc` | `Esc` |
 | 입력칸·셀 편집에서 실행 취소 — 한 글자(음절)씩 되돌린다 | `Ctrl+Z` | `Cmd+Z` |
 | 입력칸·셀 편집에서 다시 실행 — 되돌린 글자를 한 글자씩 다시 넣는다 | `Ctrl+Y` | `Cmd+Shift+Z` |
