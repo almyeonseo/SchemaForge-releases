@@ -20,7 +20,7 @@
 
 ## 4.9 개체와 코멘트 연결
 
-편집기에서 개체명을 읽어 그 개체의 이름을 보여 주고 코멘트 문서로 이어 준다. 개체명은 `Orders`, `dbo.Orders`, `[sales].[Customer]`, `DB.dbo.Orders`를 읽는다. 스키마를 생략하면 접속 계정의 기본 스키마로 찾는다. MariaDB 연결에서는 역따옴표로 감싼 이름(`` `shop`.`orders` ``)도 읽는다.
+편집기에서 개체명을 읽어 그 개체의 이름을 보여 주고 코멘트 문서로 이어 준다. 개체명은 `Orders`, `dbo.Orders`, `[sales].[Customer]`, `DB.dbo.Orders`를 읽는다. 스키마를 생략하면 접속 계정의 기본 스키마로 찾는다. MariaDB·MySQL 연결에서는 역따옴표로 감싼 이름(`` `shop`.`orders` ``)도 읽는다.
 
 ### 이름 툴팁
 
