@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.12 작성률 보기](comments-review.md) · 다음: [2.14 저장 이력](comments-history.md)
 
-이 장은 SchemaForge 1.15.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.15.1 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -69,7 +69,7 @@
 문서의 `가져오기`는 열려 있는 문서의 항목에만 넣으므로, 테이블이 많으면 이 방법이 빠르다.
 
 1. DB 탐색기에서 **맞출 DB(대상)** 노드를 오른쪽 클릭 > `파일의 코멘트와 비교...`.
-2. 파일을 고른다. 문서 툴바 `내보내기`로 만든 CSV·Excel 형식이어야 한다([3.1](import-export.md)).
+2. 파일을 고른다. 문서 툴바 `내보내기`로 만든 CSV·Excel 형식이어야 한다([3.1](import-export.md)). 파일 선택 창의 제목은 `파일의 코멘트와 비교`다.
 3. 비교 문서가 열린다. 머리글 줄이 `기준 파일 {파일명} → 대상 {서버} / {DB}`인 것만 다르고 화면과 맞추는 순서는 위와 같다.
 
 ![파일과 비교 — 기준 파일의 값과 다르거나 대상이 빈 항목만 보인다](../images/file-compare.png)
