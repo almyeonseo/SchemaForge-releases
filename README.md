@@ -1,9 +1,9 @@
 # SchemaForge
 
-데이터베이스 객체에 **한글 업무 코멘트**(표시명 + 설명)를 붙이고 관리하는
-크로스플랫폼 데스크톱 앱이다. MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle에 연결하고 Windows / macOS / Linux에서 똑같이 동작한다.
+데이터베이스 개체에 **업무 코멘트**를 붙이고 관리하는 크로스플랫폼 데스크톱 앱이다.
+코멘트 하나에 업무에서 부르는 이름(`Orders` → `주문`)과 설명을 함께 담는다. MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle에 연결하고 Windows / macOS / Linux에서 똑같이 동작한다.
 
-DB 객체를 트리와 그리드로 펼쳐 놓고 이름·설명을 훑어보며 고친 뒤 바뀐 것만 골라 저장한다.
+DB 개체를 트리와 그리드로 펼쳐 놓고 이름·설명을 훑어보며 고친 뒤 바뀐 것만 골라 저장한다.
 붙인 코멘트는 제출용 엑셀 정의서로 내보내고 SQL 편집기로 직접 확인한다.
 
 ![메인 화면](images/main-screen.png)
