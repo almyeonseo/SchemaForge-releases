@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.2 편집 화면 열기](comments-screen.md) · 다음: [2.4 채울 곳만 보기](comments-filter.md)
 
-이 장은 SchemaForge 1.15.1 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.16.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -46,4 +46,9 @@
 - 이름과 설명을 합쳐 **7,500바이트(한글 약 3,750자)**를 넘으면 저장하지 않는다. 이 한도는 SQL Server 기준이다. MariaDB·MySQL은 글자 수로 계산하고([1.6](getting-started-dbms.md#16-mariadb-연결)) Oracle은 4,000바이트([1.9](getting-started-oracle.md#19-oracle-연결)), PostgreSQL은 한도가 없다.
 - 이름과 설명을 모두 비우고 저장하면 그 개체의 코멘트를 지운다.
 
-위반한 값이 있으면 저장을 시작하지 않고 상태줄에 `저장 취소: …`로 어느 항목이 문제인지 알려 준다. 하나라도 걸리면 아무것도 저장하지 않는다.
+위반한 값이 있으면 저장을 시작하지 않는다. 하나라도 걸리면 아무것도 저장하지 않는다. 문서 맨 위에 빨간 띠가 나와 멈춘 이유
+(예: `저장하지 않았습니다. 이름에는 구분자(§)를 쓸 수 없습니다.`)와 걸린 행을 `개체 / 값 / 이유`로 다섯 개까지 보인다. 나머지는 `외 N개`로 센다.
+
+- 띠 오른쪽의 `첫 항목으로`를 누르면 걸린 첫 행이 든 탭으로 가서 그 행을 고른다. 그 행이 검색·`미작성만`·`변경만`에 가려져 있으면 거르기를 풀고 보여 준다.
+- 고쳐서 다시 저장하면 띠가 이번 검사 결과로 바뀌고, 통과하면 사라진다.
+- 상태줄의 `저장 취소: …` 문구와 출력 창 기록도 함께 남는다.

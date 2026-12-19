@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.14 저장 이력](comments-history.md) · 다음: [2.16 테이블 관계 보기(ERD)](comments-erd.md)
 
-이 장은 SchemaForge 1.15.1 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.16.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -58,5 +58,6 @@ COMMIT TRANSACTION;
 - 한 트랜잭션이라 하나라도 실패하면 아무것도 반영되지 않는다.
 - **MariaDB·MySQL 연결에서는 `ALTER` 문, Oracle 연결에서는 `COMMENT ON` 문으로 나온다.** 이 세 DBMS에서는 문장마다 바로 커밋되어, 중간에 실패하면 그 앞 문장은 이미 반영되어 있다.
 - 항목마다 위에 `이전 값 → 새 값` 주석이 붙는다. 이전 값은 이 앱이 읽은 DB 기준이다.
-- 연결 문자열과 계정은 파일에 남기지 않는다. 파일은 UTF-8(BOM)이라 SSMS에서 한글이 깨지지 않는다.
+- 연결 문자열과 계정은 파일에 남기지 않는다. 파일은 UTF-8(BOM)이라 SSMS에서 한글이 깨지지 않는다. PostgreSQL 연결에서는 BOM 없는 UTF-8이고 첫 문장이 `SET client_encoding = 'UTF8';`이라 psql의 클라이언트 인코딩과 상관없이 읽힌다.
+- PostgreSQL 연결에서 값에 NUL 문자(U+0000)가 있으면 스크립트를 만들지 않고 그 항목을 알린다. 가져온 파일에 들어 있을 수 있다.
 - 스크립트 실행은 저장 충돌 확인과 저장 이력을 거치지 않는다. 받는 쪽은 주석의 이전 값과 대상 DB의 지금 값을 견주어 본 뒤 실행한다.

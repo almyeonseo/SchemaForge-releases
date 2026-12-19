@@ -29,7 +29,7 @@ SchemaForge로 MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 개체에 이�
 |  | [2.13 다른 DB와 비교해 맞추기](comments-compare.md) | 다른 DB나 내보낸 파일을 기준으로 다르거나 빈 항목 맞추기 |
 |  | [2.14 저장 이력](comments-history.md) | 저장 이력과 이전 값으로 되돌리기 |
 |  | [2.15 변경분을 SQL 스크립트로 내보내기](comments-script.md) | 고친 값을 DB에 쓰지 않고 SQL 스크립트로 내보내기 |
-|  | [2.16 테이블 관계 보기(ERD)](comments-erd.md) | 외래키로 이어진 테이블을 이름으로 보기 |
+|  | [2.16 테이블 관계 보기(ERD)](comments-erd.md) | 외래키로 이어진 테이블을 이름으로 보기, DB의 관계 묶음 훑어보기 |
 | 3. 파일로 주고받기 | [3.1 내보내기](import-export.md) | 두 파일 기능의 차이, CSV·Excel 내보내기(보이는 행만 포함) |
 |  | [3.2 가져오기](import.md) | 엑셀에서 고친 파일을 그리드에 채우고 확인한 뒤 저장하기 |
 |  | [3.3 정의서 내보내기](definition-export.md) | 개체를 골라 표제부를 갖춘 제출용 엑셀 정의서 만들기 |
@@ -49,7 +49,7 @@ SchemaForge로 MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 개체에 이�
 | 5. 설정과 단축키 | [5.1 설정](settings-shortcuts.md) | 설정 창(테마, 화면·코드 글꼴과 글자 크기 등) |
 |  | [5.2 단축키](shortcuts.md) | Windows·macOS 단축키 표 |
 | 6. 문제 해결 | [6.1 설치와 연결](troubleshooting.md) | macOS 첫 실행, 연결 테스트의 인증서·TLS·SSL 오류, 빈 루틴 폴더 |
-|  | [6.2 DB 탐색기](troubleshooting-explorer.md) | 폴더 불러오기 실패, DB 목록이 안 보일 때, 검색에 개체가 안 나올 때 |
+|  | [6.2 DB 탐색기](troubleshooting-explorer.md) | 폴더를 읽지 못할 때, DB 목록이 안 보일 때, 검색에 개체가 안 나올 때 |
 |  | [6.3 코멘트 입력과 저장](troubleshooting-editing.md) | 저장되지 않을 때, 붙여넣기·저장 이력 |
 |  | [6.4 SQL 편집기](troubleshooting-sql.md) | 단축키, 조회 전용 오류, `GO`, 예상 규모 줄, 큰 결과 |
 |  | [6.5 업데이트](troubleshooting-info.md) | 업데이트 확인과 새 버전 설치 |
@@ -60,7 +60,7 @@ SchemaForge로 MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 개체에 이�
 
 ## 5분 만에 써 보기
 
-1. [최신 릴리스](https://github.com/almyeonseo/SchemaForge-releases/releases/latest)에서 OS에 맞는 파일을 받아 설치한다.
+1. [최신 릴리스](https://github.com/almyeonseo/SchemaForgeApp/releases/latest)에서 OS에 맞는 파일을 받아 설치한다.
 2. 앱을 켜고 시작 페이지의 **새 DB 연결**을 눌러 서버를 등록한다.
 3. 왼쪽 DB 탐색기에서 연결, 그 아래 DB, `테이블` 폴더를 차례로 더블클릭해 펼친다.
 4. 테이블 하나를 더블클릭하고 컬럼의 `이름` 칸을 두 번 클릭해 입력한다.
@@ -69,4 +69,4 @@ SchemaForge로 MS SQL Server·MariaDB·MySQL·PostgreSQL·Oracle 개체에 이�
 > 저장하면 바로 그 DB의 `MS_Description` 확장 속성(MariaDB·MySQL은 개체의 `COMMENT`, PostgreSQL·Oracle은 `COMMENT ON`)이 바뀐다. 처음에는 개발·테스트용 DB로
 > 연습하는 것이 좋다.
 
-이 설명서는 1.15.1 기준이다. 화면이 설명과 다르면 [Issues](https://github.com/almyeonseo/SchemaForge-releases/issues)에 알려 주면 고친다.
+이 설명서는 1.16.0 기준이다. 화면이 설명과 다르면 [Issues](https://github.com/almyeonseo/SchemaForgeApp/issues)에 알려 주면 고친다.

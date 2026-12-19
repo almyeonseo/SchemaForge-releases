@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.8 Excel에서 붙여넣기](comments-fill.md) · 다음: [2.10 같은 컬럼명 이름 맞추기](comments-match.md)
 
-이 장은 SchemaForge 1.15.1 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.16.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -30,6 +30,9 @@
 2. `제안으로 채우기`를 누르면 **보이는 행 중 이름이 빈 행에만** 제안이 들어간다. 검색·필터로 숨은 행은 바꾸지 않는다.
 3. 들어간 행은 `변경`으로 표시된다. `변경만`을 켜서 확인하고, 아니다 싶은 행은 [되돌린다](comments-revert.md#27-행-되돌리기).
 4. `저장`을 눌러야 DB에 반영된다.
+
+빈 이름이 있는데 넣을 제안이 없으면 줄은 그대로 남고 `빈 이름 N개에 넣을 제안이 없습니다.`와 이유가 보인다
+(예: `같은 이름으로 등록된 곳이 없습니다.`). 이때 `제안으로 채우기`는 꺼져 있다. 빈 이름이 하나도 없으면 줄이 사라진다.
 
 어떤 값을 제안하나:
 

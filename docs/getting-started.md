@@ -14,7 +14,7 @@
 
 ## 1.1 설치
 
-[최신 릴리스](https://github.com/almyeonseo/SchemaForge-releases/releases/latest)의 **Assets**에서 OS에 맞는
+[최신 릴리스](https://github.com/almyeonseo/SchemaForgeApp/releases/latest)의 **Assets**에서 OS에 맞는
 파일을 받는다. .NET 런타임이 들어 있어 따로 설치할 것이 없다.
 
 | OS | 받을 파일 | 설치 |

@@ -40,7 +40,7 @@ DB를 관리하는 사람, 정의서를 만드는 개발자, 처음 보는 DB를
 
 ## 내려받기와 설치
 
-[최신 릴리스](https://github.com/almyeonseo/SchemaForge-releases/releases/latest)의 **Assets**에서
+[최신 릴리스](https://github.com/almyeonseo/SchemaForgeApp/releases/latest)의 **Assets**에서
 OS에 맞는 파일을 받는다. 모두 .NET 런타임이 들어 있어 따로 설치할 필요가 없다.
 Assets 맨 아래의 "Source code" 압축은 이 안내문뿐이라 받지 않는다.
 
@@ -60,7 +60,7 @@ Assets 맨 아래의 "Source code" 압축은 이 안내문뿐이라 받지 않�
 - **Linux** — AppImage는 실행 권한을 주고(`chmod +x`) 실행한다. zip은 압축을 푼 자리에서 처음 한 번
   `sh install.sh`를 실행하면 실행 권한이 붙고 앱 메뉴에 등록된다.
 
-설치 파일은 이 저장소의 [Releases](https://github.com/almyeonseo/SchemaForge-releases/releases)에서만 받는다.
+설치 파일은 이 저장소의 [Releases](https://github.com/almyeonseo/SchemaForgeApp/releases)에서만 받는다.
 
 ---
 
@@ -71,7 +71,7 @@ Assets 맨 아래의 "Source code" 압축은 이 안내문뿐이라 받지 않�
 - 확인에 실패하거나 인터넷이 안 되어도 앱은 그대로 쓴다.
 - 앱이 새 버전을 스스로 내려받거나 설치하지는 않는다. 링크에서 새 파일을 받아 설치한다. Windows 설치판은 앱을 닫고 새 setup.exe로 덮어 설치하면 되고
   연결 프로필·설정·저장 이력과 저장된 비밀번호는 그대로 남는다.
-- 버전마다 바뀐 점과 알려진 제약은 [Releases](https://github.com/almyeonseo/SchemaForge-releases/releases)의 각 릴리스에 있다.
+- 버전마다 바뀐 점과 알려진 제약은 [Releases](https://github.com/almyeonseo/SchemaForgeApp/releases)의 각 릴리스에 있다.
 
 ---
 
@@ -91,7 +91,7 @@ MariaDB·MySQL은 개체의 `COMMENT`, PostgreSQL·Oracle은 `COMMENT ON`이다.
 | SQL 편집기 | 쓰기, 실패하면 롤백 | 조회 전용 | 조회 전용 | 조회 전용 |
 | 확인한 버전 | — | MariaDB 12.0 이상, MySQL 8.4 | 17 | 23ai |
 
-- 정의서 내보내기, 작성률, 저장 이력, 다른 DB·파일과 비교, 변경분 스크립트, CSV·Excel 주고받기, ERD는 다섯 DBMS에서 모두 된다.
+- 정의서 내보내기, 작성률, 저장 이력, 다른 DB·파일과 비교, 변경분 스크립트, CSV·Excel 주고받기, ERD·관계 묶음은 다섯 DBMS에서 모두 된다.
 - 조회 전용 편집기는 탭의 `쓰기 허용`을 켜면 쓴다. SQL Server만 실행 전에 `규모 확인`으로 예상 영향 규모를 본다.
 - 연결 설정과 필요한 권한은 설명서에 DBMS마다 있다:
   [MariaDB](docs/getting-started-dbms.md#16-mariadb-연결) ·
@@ -107,15 +107,15 @@ MariaDB·MySQL은 개체의 `COMMENT`, PostgreSQL·Oracle은 `COMMENT ON`이다.
 - **저장 충돌 발견** — 내가 불러온 뒤 다른 사람이 저장했으면 저장 직전에 알리고 항목별로 남길 값을 고르게 한다.
 - **Excel에서 붙여넣기** — Excel에서 복사한 이름·설명 열을 그리드에 붙여 넣는다. 빈 셀은 있던 값을 지우지 않는다.
 - **이름 제안과 맞추기** — 이름이 빈 컬럼에 같은 컬럼명에 쓰인 이름을 제안하고 여러 테이블의 같은 컬럼명을 한 화면에서 맞춘다.
-- **찾아 바꾸기·설명 편집** — 보이는 행의 이름·설명을 한꺼번에 바꾸고 긴 설명은 여러 줄 창에서 고친다.
+- **찾아 바꾸기·설명 편집** — 바뀔 행을 미리 본 뒤 보이는 행의 이름·설명을 한꺼번에 바꾸고 긴 설명은 여러 줄 창에서 고친다.
 - **작성률과 품질 점검** — DB마다 작성률, 미작성 개체, 이름이 갈린 컬럼을 보고 Excel 보고서로 저장한다. 날마다의 추이도 남는다.
 - **다른 DB·파일과 비교** — 개발 DB나 내보내 둔 파일을 기준으로 다르거나 빈 항목만 모아 기준 값을 넣는다.
 - **저장 이력** — 이 PC에서 저장한 이전 값과 새 값을 1년 동안 남기고 이전 값으로 되돌린다.
 - **변경분 스크립트** — 고친 값을 DB에 쓰지 않고 SQL 스크립트로 내보내 DBA가 대신 넣게 한다.
 - **엑셀 정의서** — 개체당 시트 하나와 표제부를 갖춘 제출용 문서를 만든다. Excel이 없어도 된다.
 - **CSV·Excel 가져오기** — 가져온 값은 그리드에만 채워지고 확인한 뒤 저장해야 DB에 반영된다.
-- **SQL 편집기** — 결과를 표로 보고 정렬·거르기 한 뒤 엑셀·CSV로 저장한다.
-- **ERD** — 테이블 하나와 외래키로 바로 이어진 테이블을 등록한 이름으로 그려 앞뒤 관계를 본다.
+- **SQL 편집기** — 결과를 표로 보고 정렬·거르기 한 뒤 엑셀·CSV로 저장한다. MariaDB·MySQL·Oracle은 결과 칸 이름 아래에 원본 컬럼의 이름을 적는다.
+- **ERD** — 테이블 하나와 외래키로 바로 이어진 테이블을 등록한 이름으로 그려 앞뒤 관계를 본다. DB 하나에서 외래키로 엮인 테이블 묶음을 목록으로 훑어보고 ERD로 들어간다.
 - **코드 복사** — 테이블·뷰를 컬럼마다 이름과 설명을 주석으로 단 C#·Java 클래스로 복사한다.
 - **DB 탐색기** — 한 연결 아래 같은 서버의 DB가 모두 보이고 개체명·컬럼명·이름으로 찾는다. 연결 순서는 창 하나에서 끌어 정리한다.
 
@@ -128,7 +128,7 @@ MariaDB·MySQL은 개체의 `COMMENT`, PostgreSQL·Oracle은 `COMMENT ON`이다.
 - **서명·공증하지 않은 앱이다.** 처음 실행할 때 Windows SmartScreen과 macOS가 경고한다(위 [내려받기와 설치](#내려받기와-설치)).
 - **OS마다 확인한 범위가 다르다.** Windows와 macOS(Apple Silicon)는 실제 기기에서 확인한다. Linux는 실제 기기에서 확인하지 못한 화면이 남아 있고
   SQL 편집기의 한글 조합 표시를 꺼 두었다. Windows 설치 프로그램, AppImage, Intel Mac용 dmg는 파일 구조까지 확인했고 그 OS에서 실행해 보지는 않았다.
-  문제가 있으면 [Issues](https://github.com/almyeonseo/SchemaForge-releases/issues)에 알려 주면 고친다.
+  문제가 있으면 [Issues](https://github.com/almyeonseo/SchemaForgeApp/issues)에 알려 주면 고친다.
 - **DBMS마다 할 수 있는 일이 다르다.** 위 [지원 범위](#dbms별-지원-범위) 표와 각 릴리스의 "알려진 제약"을 본다.
 - **저장은 실제 서버의 코멘트를 바꾼다.** 처음에는 개발·테스트용 DB로 연습한다. 한 연결 아래 같은 서버의 DB가 모두 보이므로 운영 DB 노드를 고르지 않았는지 확인한다.
 
@@ -161,6 +161,6 @@ MariaDB·MySQL은 개체의 `COMMENT`, PostgreSQL·Oracle은 `COMMENT ON`이다.
 
 ## 문의·버그 제보
 
-[Issues](https://github.com/almyeonseo/SchemaForge-releases/issues)에 남긴다. 오류가 났다면
+[Issues](https://github.com/almyeonseo/SchemaForgeApp/issues)에 남긴다. 오류가 났다면
 `logs/error.log`를 함께 붙여 주면 원인을 찾기 쉽다(연결 문자열의 비밀번호는
 지운 뒤 기록된다).

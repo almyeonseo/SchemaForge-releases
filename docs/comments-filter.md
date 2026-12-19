@@ -2,7 +2,7 @@
 
 [목차](README.md) · 이전: [2.3 값 입력하기](comments-input.md) · 다음: [2.5 저장하기](comments-save.md)
 
-이 장은 SchemaForge 1.15.1 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
+이 장은 SchemaForge 1.16.0 기준이다. MariaDB·MySQL·PostgreSQL·Oracle 연결에서 달라지는 점은 [1.6](getting-started-dbms.md#16-mariadb-연결)~[1.9](getting-started-oracle.md#19-oracle-연결)에 모아 두었다.
 
 - [2.1 코멘트는 어디에 저장되나](comments.md#21-코멘트는-어디에-저장되나)
 - [2.2 편집 화면 열기](comments-screen.md#22-편집-화면-열기)
@@ -38,6 +38,8 @@
 - 개체 문서의 머리글(개체 자신)은 거르지 않고 늘 보인다.
 - 거르기는 DB를 다시 읽지 않으므로 편집하던 값은 사라지지 않는다.
 - 거른 뒤 상태줄에 보이는 수와 전체 수가 나온다. 예: `'주문' 검색 + 미작성만 + 변경만: 3개 / 전체 120개.`
+- 걸러서 남는 행이 없으면 표 가운데에 `조건에 맞는 컬럼이 없습니다.`와 걸린 조건(`조건: '주문' 검색 + 미작성만`)이 보인다. 그 아래 `조건 풀기`를 누르면
+  검색어를 지우고 `미작성만`·`변경만`을 끈다. 편집하던 값과 변경 표시는 그대로다.
 - 걸러져 안 보이는 변경이 있으면 상태줄에 `화면에 보이지 않는 변경 항목 N개도 저장 대상입니다.`가 붙는다. 저장은 화면에 보이는 것과 상관없이 문서 전체의 변경을 저장한다.
 
 ### 행이 바로 사라지지 않는 이유
